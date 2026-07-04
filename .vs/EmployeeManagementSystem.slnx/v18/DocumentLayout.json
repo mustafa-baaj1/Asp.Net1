@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\antex\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\antex\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\antex\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\services\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\services\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|c:\\users\\antex\\onedrive\\desktop\\employeemanagementsystem\\employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E840F7-F152-42BE-89CE-1E9F778FC07D}|EmployeeManagementSystem\\EmployeeManagementSystem.csproj|solutionrelative:employeemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeManager.cs",
+              "DocumentMoniker": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Services\\EmployeeManager.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Services\\EmployeeManager.cs",
+              "ToolTip": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Services\\EmployeeManager.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Services\\EmployeeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T00:38:29.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T00:37:48.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T00:31:45.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementSystem\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\ANTEX\\OneDrive\\Desktop\\EmployeeManagementSystem\\EmployeeManagementSystem\\Models\\Person.cs",
+              "RelativeToolTip": "EmployeeManagementSystem\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T00:37:04.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
